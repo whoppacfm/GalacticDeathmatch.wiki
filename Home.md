@@ -1,4 +1,4 @@
-Welcome to the GalacticDeathmatch wiki!
+Galactic Deathmatch
 
 2D Space Shooter Game
 

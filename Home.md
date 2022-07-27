@@ -1,4 +1,7 @@
 Welcome to the GalacticDeathmatch wiki!
+
+Blitzmax based 2D Space Shooter Game with Lua AI Script infusion
+
 ![3](https://user-images.githubusercontent.com/13801775/181355249-5eeb3063-8703-47f7-83b7-88327d408813.jpg)
 ![2](https://user-images.githubusercontent.com/13801775/181355256-a3aaa2e1-b062-481a-8c4e-5aa4591fa44e.jpg)
 ![4](https://user-images.githubusercontent.com/13801775/181355270-ca1025fc-51d8-4f4e-9744-89b6f20d67b5.jpg)

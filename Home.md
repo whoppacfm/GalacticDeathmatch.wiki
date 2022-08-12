@@ -1,7 +1,9 @@
 Galactic Deathmatch
 
 2D Space Shooter Game
-
+<br/>
+Game Download: https://whoppagamer.itch.io/galactic-deathmatch
+<br/>
 Gameplay: https://www.youtube.com/watch?v=WIKsiILtepw
 <br/>
 Tower Defense: https://www.youtube.com/watch?v=h2whxUWR8NY
